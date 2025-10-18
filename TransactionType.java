@@ -1,0 +1,10 @@
+public enum TransactionType {
+	DEPOSIT,
+	WITHDRAWAL,
+	TRANSFER_IN,
+	TRANSFER_OUT,
+	FEE,
+	ZAKAT,
+	INTEREST,
+	WITHDRAWAL_TAX
+}
